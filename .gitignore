@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.pcap
+*.cap
+*.22000
+wardriver_whitelist.json
+wardriver_state.json
+captures/
+pmkids/
+.warboy-wardriver/

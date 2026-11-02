@@ -1,0 +1,9 @@
+{
+  "_comment": "Rename to wardriver_whitelist.json. The CLIENT lists their own/known devices here; these are NEVER touched. Everything else in the authorized area is assessed. Empty = nothing is attacked (fail-safe).",
+  "ssid_whitelist":        {"entries": ["client-corp-wifi", "client-guest"]},
+  "ssid_pattern_whitelist":{"entries": ["client-"]},
+  "bssid_whitelist":       {"entries": ["AA:BB:CC:DD:EE:FF"]},
+  "bssid_oui_whitelist":   {"entries": ["AA:BB:CC"]},
+  "client_macs":           {"entries": ["11:22:33:44:55:66"]},
+  "_updated": "2026-01-01T00:00:00Z"
+}
