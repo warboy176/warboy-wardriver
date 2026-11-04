@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.jpg" alt="WARDRIVER — Network of Valhalla" width="100%"></p>
+
 # warboy-wardriver
 
 A full-Linux, Scapy-based **WiFi rogue-device assessment & handshake-capture**
