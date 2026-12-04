@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>warboy-wardriver — Authorized WiFi rogue-device assessment &amp; WPA…</title>
+<meta name="description" content="Authorized WiFi rogue-device assessment &amp; WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.">
+<link rel="canonical" href="https://warboy176.github.io/warboy-wardriver/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="hashcat, penetration-testing, pmkid, python, rogue-access-point, scapy, wardriving, wifi, wireless-security, wpa-handshake">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="warboy-wardriver — Authorized WiFi rogue-device assessment &amp; WPA…">
+<meta property="og:description" content="Authorized WiFi rogue-device assessment &amp; WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.">
+<meta property="og:url" content="https://warboy176.github.io/warboy-wardriver/">
+<meta property="og:image" content="https://warboy176.github.io/warboy-wardriver/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="warboy-wardriver — Authorized WiFi rogue-device assessment &amp; WPA…">
+<meta name="twitter:description" content="Authorized WiFi rogue-device assessment &amp; WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.">
+<meta name="twitter:image" content="https://warboy176.github.io/warboy-wardriver/banner.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "warboy-wardriver", "description": "Authorized WiFi rogue-device assessment & WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.", "url": "https://warboy176.github.io/warboy-wardriver/", "codeRepository": "https://github.com/warboy176/warboy-wardriver", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "hashcat, penetration-testing, pmkid, python, rogue-access-point, scapy, wardriving, wifi, wireless-security, wpa-handshake", "image": "https://warboy176.github.io/warboy-wardriver/banner.jpg"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ warboy-wardriver</span></nav><a class="btn" href="https://github.com/warboy176/warboy-wardriver">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>warboy-wardriver</h1>
+<p class="lede">Authorized WiFi rogue-device assessment &amp; WPA handshake/PMKID capture (Scapy). Client-whitelist friendly-fire protection. By Warboy.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/warboy-wardriver">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p align="center"><img src="banner.jpg" alt="WARDRIVER — Network of Valhalla" width="100%"></p>
+
+
+<p>A full-Linux, Scapy-based <strong>WiFi rogue-device assessment &amp; handshake-capture</strong>
+tool for <strong>authorized</strong> wireless engagements. Built by <strong>Warboy</strong>.</p>
+<p>In a defined, in-scope area it channel-hops 2.4 + 5 GHz, maps every access point
+and client it sees, flags devices that <strong>aren't on the client's whitelist</strong> as
+potential rogue/unauthorized devices, and captures WPA handshakes + PMKIDs for
+offline analysis (e.g. <a href="https://hashcat.net">hashcat</a>).</p>
+<h2>⚠️ Authorization is mandatory — read this first</h2>
+<p>Run this <strong>only</strong> where you're authorized to assess the WiFi in the area: your
+own lab, or a client engagement with <strong>written permission</strong> covering the
+environment. Deauthenticating or capturing handshakes from networks you don't
+own or aren't authorized to test is <strong>illegal in most jurisdictions</strong>. You are
+solely responsible for lawful use.</p>
+<h2>Friendly-fire protection (whitelist)</h2>
+<p>The <strong>client provides a whitelist of their own/known devices</strong> — the APs,
+SSIDs, and client MACs that must never be disturbed. Those are always skipped;
+the tool only assesses the rest of the in-scope area to surface unauthorized
+devices.</p>
+<p><strong>Fail-safe:</strong> with <strong>no whitelist file, an empty list, or a stale one</strong>, the
+tool treats everything as protected and takes <strong>no offensive action</strong> — it just
+maps. You load a real client whitelist to enable an assessment.</p>
+<pre><code class="language-jsonc">// wardriver_whitelist.json  (client-provided known devices to PROTECT)
+{
+  &quot;ssid_whitelist&quot;:        {&quot;entries&quot;: [&quot;client-corp-wifi&quot;]},
+  &quot;ssid_pattern_whitelist&quot;:{&quot;entries&quot;: [&quot;client-&quot;]},
+  &quot;bssid_whitelist&quot;:       {&quot;entries&quot;: [&quot;AA:BB:CC:DD:EE:FF&quot;]},
+  &quot;bssid_oui_whitelist&quot;:   {&quot;entries&quot;: [&quot;AA:BB:CC&quot;]},
+  &quot;client_macs&quot;:           {&quot;entries&quot;: [&quot;11:22:33:44:55:66&quot;]}
+}
+</code></pre>
+<h2>What it does</h2>
+<ul>
+<li>Monitor-mode channel hopping (2.4 GHz + 5 GHz)</li>
+<li>Live AP/client mapping (BSSID, SSID, channel, encryption, signal)</li>
+<li>Rogue/unauthorized device surfacing (anything not on the client whitelist)</li>
+<li>WPA 4-way handshake capture → <code>captures/*.pcap</code></li>
+<li>PMKID capture (clientless, from EAPOL M1) → ready for hashcat 22000</li>
+<li>State persistence; graceful monitor-mode restore on exit</li>
+</ul>
+<h2>Hardware</h2>
+<p>Any adapter with <strong>monitor mode + packet injection</strong> (e.g. RTL8812BU/8822BU USB
+dongles). Root required (raw 802.11).</p>
+<h2>Install &amp; run</h2>
+<pre><code class="language-bash">pip install -r requirements.txt
+cp wardriver_whitelist.example.json wardriver_whitelist.json   # client's known devices
+sudo python3 wardriver.py -i wlan1 -t 600
+</code></pre>
+<h2>Just want to map WiFi, never touch it?</h2>
+<p>See the passive sister project <strong><a href="https://github.com/warboy176/wifi-dongle-wardriver">wifi-dongle-wardriver</a></strong>
+— receive-only, WiGLE CSV, zero attack code.</p>
+<h2>License</h2>
+<p>MIT — see <a href="https://github.com/warboy176/warboy-wardriver/blob/main/LICENSE">LICENSE</a>. Use responsibly and legally.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/warboy-wardriver">warboy176/warboy-wardriver on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
